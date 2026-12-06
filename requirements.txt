@@ -1,8 +1,6 @@
 fastapi
-uvicorn[standard]
-pydantic
-python-multipart
+uvicorn
+ultralytics
 opencv-python-headless
-mediapipe
-numpy<2.0
 pillow
+numpy
